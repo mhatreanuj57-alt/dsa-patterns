@@ -17,3 +17,9 @@ The sums are 2, 5 and 10. Initialize the best from the first window so all-negat
 Start with prefix frequency {0: 1}. Scan [2, -2, 2] and look up each running sum before incrementing its frequency.
 
 The prefixes 2, 0 and 2 contribute 0, 1 and 1. Both overlapping zero-sum intervals count.
+
+## Track the best ending sum
+
+For [-4, 3, -1, 5, -9], choose between starting at each element and extending the preceding sum.
+
+The ending sums are -4, 3, 2, 7 and -2. Keep the maximum 7 even after the final drop.
