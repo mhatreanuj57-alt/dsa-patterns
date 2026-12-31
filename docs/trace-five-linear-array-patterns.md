@@ -23,3 +23,9 @@ The prefixes 2, 0 and 2 contribute 0, 1 and 1. Both overlapping zero-sum interva
 For [-4, 3, -1, 5, -9], choose between starting at each element and extending the preceding sum.
 
 The ending sums are -4, 3, 2, 7 and -2. Keep the maximum 7 even after the final drop.
+
+## Resolve next greater values
+
+Scan [3, 1, 4, 4] with a stack of unresolved indices. Pop while the top value is strictly smaller than the current value.
+
+The first 4 resolves both 1 and 3. Neither 4 has a greater successor. Equal values must stay on the stack.
