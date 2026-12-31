@@ -17,3 +17,9 @@ The components are {A,B}, {C,D} and {E}. Iterate over vertices so isolated E is 
 Follow A to B to C to B. Keep an active set for the current DFS path and a separate completed set.
 
 The second visit to active B closes a cycle. An edge to a completed vertex alone would not prove one.
+
+## Peel dependencies in order
+
+With A and B both required by C and C required by D, initialize the queue with zero-indegree vertices.
+
+Either A or B can lead. Only release C after both have run. If the queue empties early, a cycle remains.
