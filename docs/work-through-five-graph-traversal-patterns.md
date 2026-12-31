@@ -23,3 +23,9 @@ The second visit to active B closes a cycle. An edge to a completed vertex alone
 With A and B both required by C and C required by D, initialize the queue with zero-indegree vertices.
 
 Either A or B can lead. Only release C after both have run. If the queue empties early, a cycle remains.
+
+## Reject an odd cycle
+
+Give vertex A one color in triangle A-B-C-A. Give both neighbors the other color.
+
+Edge B-C now has identical endpoint colors, proving the graph is not bipartite. Restart coloring for any unseen component.
