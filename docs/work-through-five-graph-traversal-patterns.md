@@ -11,3 +11,9 @@ B and C get distance 1. D gets distance 2 and enters the queue only once, regard
 Use vertices A through E with undirected edges A-B and C-D. Start a traversal at each unseen vertex.
 
 The components are {A,B}, {C,D} and {E}. Iterate over vertices so isolated E is included.
+
+## Detect a directed cycle
+
+Follow A to B to C to B. Keep an active set for the current DFS path and a separate completed set.
+
+The second visit to active B closes a cycle. An edge to a completed vertex alone would not prove one.
